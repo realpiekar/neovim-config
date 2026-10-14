@@ -1,0 +1,21 @@
+require("intellij")("intellij_light", "light", {
+  bg = "#ffffff", fg = "#080808", panel = "#f7f8fa", panel_active = "#ebecf0", panel_fg = "#27282e",
+  border = "#c9ccd6", muted = "#6c707e", accent = "#3369d6",
+  gutter = "#ffffff", line_nr = "#aeb3c2", line_nr_active = "#767a8a", caret_row = "#f5f8fe", whitespace = "#adadad",
+  selection = "#a6d2ff", list_selection = "#d4e2ff", search = "#fcd47e", folded = "#e9f5e6",
+  reference = "#edebfc", reference_write = "#fce8f4", brace = { fg = "#080808", bg = "#93d9d9" },
+  keyword = "#0033b3", string = "#067d17", escape = "#0037a6", regexp = "#264eff", number = "#1750eb",
+  comment = { fg = "#8c8c8c", italic = true }, doc = { fg = "#8c8c8c", italic = true }, todo = { fg = "#008dde", italic = true },
+  metadata = "#9e880d", field = "#871094", func = "#00627a", macro = "#dd6718",
+  tag = "#0033b3", attribute = "#174ad4", key = "#0033b3", link = "#006dcc", code_bg = "#f4f7f9",
+  builtin = "#000080", self = "#94558d", predef = "#080808",
+  go_call = "#36666b", go_type = "#336ecc", go_package = "#805900", rust_call = "#080808",
+  added = "#208a3c", changed = "#3574f0", removed = "#818594", untracked = "#b23247",
+  diff_add = "#bee6be", diff_change = "#dee8fc", diff_text = "#c2d8f2", diff_delete = "#d6d6d6",
+  error = "#db3b4b", warning = "#a46704", info = "#3369d6", hint = "#6c707e", ok = "#208a3c",
+  error_line = "#ff0000", warning_line = "#f2bf57", typo = "#b0d1ab",
+  terminal = {
+    "#000000", "#ce0505", "#067d17", "#b28c00", "#063fdb", "#b309b3", "#028e8e", "#929292",
+    "#656565", "#ff1616", "#16b42c", "#ecc32c", "#2d61f0", "#e617e6", "#15c1c1", "#c9c9c9",
+  },
+})

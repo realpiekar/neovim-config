@@ -1,0 +1,21 @@
+require("intellij")("darcula", "dark", {
+  bg = "#2b2b2b", fg = "#a9b7c6", panel = "#3c3f41", panel_active = "#4e5254", panel_fg = "#bbbbbb",
+  border = "#616161", muted = "#8c8c8c", accent = "#589df6",
+  gutter = "#313335", line_nr = "#606366", line_nr_active = "#a4a3a3", caret_row = "#323232", whitespace = "#606060",
+  selection = "#214283", list_selection = "#113a5c", search = "#32593d", folded = "#3a3a3a",
+  reference = "#344134", reference_write = "#40332b", brace = { fg = "#ffef28", bg = "#3b514d", bold = true },
+  keyword = "#cc7832", string = "#6a8759", escape = "#cc7832", regexp = "#6a8759", number = "#6897bb",
+  comment = { fg = "#808080" }, doc = { fg = "#629755", italic = true }, todo = { fg = "#a8c023", italic = true },
+  metadata = "#bbb529", field = "#9876aa", func = "#ffc66d", macro = "#4eade5",
+  tag = "#e8bf6a", attribute = "#bababa", key = "#cc7832", link = "#589df6", code_bg = "#3c3d3d",
+  builtin = "#8888c6", self = "#94558d", predef = "#cc7832",
+  go_call = "#b09d79", go_type = "#6fafbd", go_package = "#afbf7e", rust_call = "#ffc66d",
+  added = "#629755", changed = "#6897bb", removed = "#8c8c8c", untracked = "#d1675a",
+  diff_add = "#294436", diff_change = "#303c47", diff_text = "#385570", diff_delete = "#484a4a",
+  error = "#ff6b68", warning = "#be9117", info = "#589df6", hint = "#8c8c8c", ok = "#629755",
+  error_line = "#bc3f3c", warning_line = "#be9117", typo = "#659c6b",
+  terminal = {
+    "#000000", "#f0524f", "#5c962c", "#a68a0d", "#3993d4", "#a771bf", "#00a3a3", "#808080",
+    "#595959", "#ff4050", "#4fc414", "#e5bf00", "#1fb0ff", "#ed7eed", "#00e5e5", "#ffffff",
+  },
+})
