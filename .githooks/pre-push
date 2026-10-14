@@ -1,0 +1,35 @@
+#!/usr/bin/env bash
+set -euo pipefail
+unset GIT_DIR GIT_WORK_TREE GIT_INDEX_FILE GIT_PREFIX
+
+not_checked=2
+
+run_tests() {
+  nvim --clean --headless -l tests/run.lua "$@"
+}
+
+pushed_commit() {
+  [ -t 0 ] || awk '$2 ~ /[1-9a-f]/ && !commit { commit = $2 } END { print commit }'
+}
+
+stop_install_check() {
+  { kill "$install_check" && wait "$install_check"; } 2> /dev/null || true
+  rm -f "$install_log"
+}
+
+commit=$(pushed_commit)
+install_log=$(mktemp)
+scripts/install_check.sh "${commit:-HEAD}" &> "$install_log" &
+install_check=$!
+trap stop_install_check EXIT
+
+echo "modules and folders without dependency cycles" >&2
+run_tests layout
+echo "all tests" >&2
+run_tests
+
+status=0
+wait "$install_check" || status=$?
+trap 'rm -f "$install_log"' EXIT
+cat "$install_log" >&2
+[ "$status" -eq 0 ] || [ "$status" -eq "$not_checked" ]
